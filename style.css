@@ -170,10 +170,6 @@ h2 {
   text-align: right;
 }
 
-.cta-section {
-  background-color: var(--clr-white-main-logo-bg);
-}
-
 .cta-container {
   background-color: var(--clr-blue-btn);
   color: white;
@@ -184,6 +180,7 @@ h2 {
   text-align: left;
   justify-content: space-between;
   align-items: center;
+  border-radius: 1rem;
 }
 
 h3 {
@@ -192,7 +189,7 @@ h3 {
 
 .cta-container p {
   font-size: 18px;
-  color: var(--clr-white-sec);
+  color: var(--clr-white-main-logo-bg);
 }
 
 .cta-btn {
